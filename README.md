@@ -46,12 +46,12 @@ Both are forks of existing open-source projects, not projects I started.
 
 ## Open-source contributions
 
-| Project | Focus |
-| --- | --- |
-| [Overlay](https://github.com/os-scar/overlay) | Browser extension for evaluating open-source packages. |
-| [Caspion / כספיון](https://github.com/brafdlog/caspion) | Importing Israeli bank and credit-card transactions for budget tracking. |
-| [Israeli Bank Scrapers](https://github.com/eshaham/israeli-bank-scrapers) | Library for retrieving data from supported Israeli banks and credit-card companies. |
-| [2MS](https://github.com/Checkmarx/2ms) | Scanning files and connected systems for exposed secrets. |
+| Project | Focus | My role |
+| --- | --- | --- |
+| [Overlay](https://github.com/os-scar/overlay) | Browser extension for evaluating open-source packages. | Core maintainer |
+| [Caspion / כספיון](https://github.com/brafdlog/caspion) | Importing Israeli bank and credit-card transactions for budget tracking. | Core maintainer |
+| [Israeli Bank Scrapers](https://github.com/eshaham/israeli-bank-scrapers) | Library for retrieving data from supported Israeli banks and credit-card companies. | Maintainer |
+| [2MS](https://github.com/Checkmarx/2ms) | Scanning files and connected systems for exposed secrets. | Contributor |
 
 ## Public experiments
 
@@ -91,6 +91,7 @@ Principles
 - Do not mention partners or that projects are taken on; keep dating, family, finance, job-search and other private material out.
 - Every project line is verified against its repository (description, license, archived/fork flag, package registry) and against https://baruchiro.com/projects; forks, early experiments and archived tools are labelled, never presented as launches.
 - A claim that cannot be verified from a live source is removed, not kept.
+- Role in a shared project comes from GitHub evidence, never from the project's own wording: contributor = merged PRs only, no write access; maintainer = write or admin access and among the top mergers of recent merged PRs; core maintainer = maintainer who is also a top-two committer of the repository. Re-check repository permissions, merged-by counts and the contributors list before changing a role.
 
 Sources
 - Positioning, tone and call to action: the owner's canonical BIO note (private).
