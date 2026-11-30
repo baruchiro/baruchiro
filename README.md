@@ -1,8 +1,10 @@
 ### Hi there 👋
 
-I’m a software developer, open-source contributor and mentor at [Ma’akaf (מעקף)](https://discord.gg/Fq7WstPR). I build developer tools and automations, and write about them [in Hebrew](https://baruchiro.com/).
+I build automation and AI solutions for real needs, in business and day to day: what actually works, when a simple solution is enough, and how to keep control of the process.
 
-[My projects](https://baruchiro.com/projects) · [Contact me](https://cal.com/baruchiro/30m)
+[Book a meeting to look at a solution](https://baruchiro.com) · [Website and blog (Hebrew)](https://baruchiro.com/blog) · [Projects](https://baruchiro.com/projects)
+
+I also build open-source developer tools, contribute to existing projects, and take part in [Ma’akaf (מעקף)](https://discord.com/invite/a2VyCjRk2M), an Israeli community that helps people start contributing to open source.
 
 ## Developer tools
 
@@ -33,12 +35,14 @@ The same review-status file can also be viewed through the [Herdr mod](https://g
 | [Paperless-ngx nodes for n8n](https://github.com/baruchiro/n8n-nodes-paperless-ngx) | Community nodes for documents, tags and document details. Source and development instructions available. |
 | [Location Reminders](https://github.com/baruchiro/lovelace-location-reminders) | Experimental Home Assistant integration and card for location-based reminders. |
 
-These repositories include my work on existing open-source projects; they are not all projects I started.
+### MCP servers (forks I develop)
 
-| Project | What it does |
-| --- | --- |
-| [Actual Budget MCP](https://github.com/baruchiro/actual-mcp) | MCP server connecting AI tools to Actual Budget. |
-| [Paperless-ngx MCP](https://github.com/baruchiro/paperless-mcp) | MCP server for working with Paperless-ngx documents, tags and correspondents. |
+Both are forks of existing open-source projects, not projects I started.
+
+| Project | What it does | Upstream |
+| --- | --- | --- |
+| [Actual Budget MCP](https://github.com/baruchiro/actual-mcp) | MCP server connecting AI tools to Actual Budget. | [s-stefanov/actual-mcp](https://github.com/s-stefanov/actual-mcp) |
+| [Paperless-ngx MCP](https://github.com/baruchiro/paperless-mcp) | MCP server for working with Paperless-ngx documents, tags and correspondents. | [nloui/paperless-mcp](https://github.com/nloui/paperless-mcp) |
 
 ## Open-source contributions
 
@@ -69,10 +73,6 @@ These repositories include my work on existing open-source projects; they are no
 
 [use-route-as-state](https://github.com/baruchiro/use-route-as-state) uses a React Router route and query string as component state. [npm package](https://www.npmjs.com/package/use-route-as-state).
 
-## ⚡ Fun facts
-
-- [My first contribution](https://github.com/MicrosoftDocs/cpp-docs/pull/264#issuecomment-393606707) was the **space** char to _Microsoft Docs_ 😂
-
 ## Achievements
 
 <p>
@@ -81,3 +81,20 @@ These repositories include my work on existing open-source projects; they are no
         <img src="https://api.vaunt.dev/v1/github/entities/baruchiro/achievements?format=svg&limit=3" width="350" />
     </a>
 </p>
+
+<!--
+How this README is maintained (regenerate from principles and sources, not by editing text):
+
+Principles
+- Open with what is built and the value it gives (real needs, simple solutions, control of the process); no "here I share" openers.
+- Call to action: book a meeting to look at a solution, via https://baruchiro.com.
+- Do not mention partners or that projects are taken on; keep dating, family, finance, job-search and other private material out.
+- Every project line is verified against its repository (description, license, archived/fork flag, package registry) and against https://baruchiro.com/projects; forks, early experiments and archived tools are labelled, never presented as launches.
+- A claim that cannot be verified from a live source is removed, not kept.
+
+Sources
+- Positioning, tone and call to action: the owner's canonical BIO note (private).
+- Projects: https://baruchiro.com/projects and the GitHub repositories linked above (README, GitHub API).
+- Packages: VS Code Marketplace, npm and NuGet registries.
+- Communities: https://baruchiro.com/communities.
+-->
